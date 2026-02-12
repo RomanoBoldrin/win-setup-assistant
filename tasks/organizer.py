@@ -44,9 +44,6 @@ def atalhosDesktop():
             else:
                 print(f"[info] Atalho '{atalho}' não encontrado na origem.")
 
-    except Exception as e:
-        print(f"[erro] Falha ao copiar atalhos: {e}")
-
         # Adiciona atalhos do Browser
         urlsToPin = {
             "Lista Telefônica": "http://lista.cerquilho.sp.gov.br/",
