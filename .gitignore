@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# C extensions
+*.so
+
+# Virtual Environments
+env/
+venv/
+ENV/
+.venv/
+env.bak/
+.venv.bak/
+
+# Packaging & Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+*.manifest
+*.spec.log
+*.tmp
+*.pyz
+*.toc
+*.bak
+*.pkg
+*.dll
+*.log
+
+# PyInstaller
+build/
+dist/
+
+# Unit testing / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+pytest_cache/
+
+# Development & Local Configs
+*.dev
+**/*.dev
+*.local
+**/*.local
+
+.dev/
+.local/
+**/.dev/
+**/.local/
+
+# Secrets / Env Vars
+.env
+.env.*
+secrets.*
+*.secrets.*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+desktop.ini
